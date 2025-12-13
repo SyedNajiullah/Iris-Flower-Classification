@@ -19,6 +19,7 @@ You can obtain the dataset from common machine learning sources such as Kaggle o
 - `data/` – Dataset file(s) (e.g., `iris.csv`)
 - `app.py` – Contains all the routes
 - `model/` – Saved trained model
+- `schema/` – Contains user input valdation using Pydantic
 - `requirements.txt` – Contains all the libraries with their versions to run the repository 
 - `train.py` – Contains loading of model and dataset, spliting it into X, Y chunks and then spliting it into X_train, X_test, y_train, y_test chunks
 - `README.md` – Project documentation
@@ -35,26 +36,25 @@ pip install -r requirements.txt
 
 1. Clone the repository and run using the FasiAPI command:
 
-1.2 
+1.2 - Run the following command 
 ```bash
 git clone https://github.com/SyedNajiullah/Iris-Flower-Classification.git
 cd Iris-Flower-Classification
 ```
-1.3 run the following command 
+1.3 - Run the following command 
 
 ```bash
 uvicorn app:app --reload
 ```
 Click on the given url.
 
-
 2. Run using the Docker image:
 
-    2.1 Go to https://hub.docker.com/r/1649123/iris-classifier <br>
-    2.2 Pull the image usng the command or the pull button on docker desktop <br>
-    2.3 Runt the image using the run command or run button on docker desktop <br>
-    2.4 Give port number example 8080, or 8000 <br>
-    2.5 Click on the url given by docker replace https://0.0.0.0:8000 with **https://localhost:8000** if port selected is 8000 <br>
+    2.1 - Go to https://hub.docker.com/r/1649123/iris-classifier <br>
+    2.2 - Pull the image usng the command or the pull button on docker desktop <br>
+    2.3 - Run the image using the run command or run button on docker desktop <br>
+    2.4 - Give port number example 8080, or 8000 <br>
+    2.5 - Click on the url given by docker replace https://0.0.0.0:8000 with **https://localhost:8000** if port selected is 8000 <br>
 
 ## Model Summary
 
